@@ -7,6 +7,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <link rel="stylesheet" href="jemdoc.css" type="text/css" />
 <title>Research</title>
+<style type="text/css">
+/* Funding acknowledgement; isolated to the Research page. */
+#funding-support .funders { display: flex; flex-wrap: wrap; gap: 18px; margin: 16px 0 12px; }
+#funding-support .funder { box-sizing: border-box; flex: 1 1 250px; max-width: calc(50% - 9px); min-width: 215px; padding: 14px 12px; border: 1px solid #e3e8ee; border-radius: 6px; text-align: center; background: #fff; }
+#funding-support .funder-logo { height: 112px; display: flex; align-items: center; justify-content: center; }
+#funding-support .funder-logo img { display: block; max-width: 100%; max-height: 110px; width: auto; height: auto; }
+#funding-support .funder-name { margin: 9px 0 0; font-size: 0.96em; line-height: 1.4; }
+#funding-support .funder-name a { text-decoration: none; }
+#funding-support .funding-note { margin-top: 11px; font-size: 0.85em; color: #666; }
+@media (max-width: 650px) { #funding-support .funder { flex-basis: 100%; max-width: 100%; min-width: 0; } }
+</style>
 </head>
 <body>
 <table summary="Table for page layout." id="tlayout">
@@ -63,8 +74,32 @@
 
 <p>For publications associated with these directions, please see the <a href="publications.html">Publications</a> page.</p>
 
+<div id="funding-support">
+<h2>Research Support</h2>
+<p>We gratefully acknowledge research support from the following organizations.</p>
+<div class="funders">
+  <div class="funder">
+    <div class="funder-logo"><a href="https://www.nsf.gov/" target="_blank" rel="noopener noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/National_Science_Foundation_%28NSF%29_Logo.svg/320px-National_Science_Foundation_%28NSF%29_Logo.svg.png" alt="U.S. National Science Foundation logo" loading="lazy" /></a></div>
+    <p class="funder-name"><a href="https://www.nsf.gov/" target="_blank" rel="noopener noreferrer">U.S. National Science Foundation (NSF)</a></p>
+  </div>
+  <div class="funder">
+    <div class="funder-logo"><a href="https://www.defense.gov/" target="_blank" rel="noopener noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/United_States_Department_of_Defense_Logo_%282021%29_Icon.svg/330px-United_States_Department_of_Defense_Logo_%282021%29_Icon.svg.png" alt="U.S. Department of Defense logo" loading="lazy" /></a></div>
+    <p class="funder-name"><a href="https://www.defense.gov/" target="_blank" rel="noopener noreferrer">U.S. Department of Defense (DoD)</a></p>
+  </div>
+  <div class="funder">
+    <div class="funder-logo"><a href="https://www.uri.edu/" target="_blank" rel="noopener noreferrer"><img src="https://web.uri.edu/wp-content/uploads/sites/1443/URI-tagline.png" alt="University of Rhode Island Think Big We Do logo" loading="lazy" /></a></div>
+    <p class="funder-name"><a href="https://www.uri.edu/" target="_blank" rel="noopener noreferrer">University of Rhode Island (URI)</a></p>
+  </div>
+  <div class="funder">
+    <div class="funder-logo"><a href="https://champlinfoundation.org/" target="_blank" rel="noopener noreferrer"><img src="https://champlinfoundation.org/wp-content/uploads/2023/08/Logo-Stacked.png" alt="The Champlin Foundation logo" loading="lazy" /></a></div>
+    <p class="funder-name"><a href="https://champlinfoundation.org/" target="_blank" rel="noopener noreferrer">The Champlin Foundation</a></p>
+  </div>
+</div>
+<p class="funding-note">Acknowledgment of support does not imply endorsement of this research or its findings by the supporting organizations.</p>
+</div>
+
 <div id="footer">
-<div id="footer-text">Last updated: November 2026.</div>
+<div id="footer-text">Last updated: December 2026.</div>
 </div>
 </td>
 </tr>
