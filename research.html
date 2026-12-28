@@ -16,6 +16,16 @@
 #funding-support .funder-name { margin: 9px 0 0; font-size: 0.96em; line-height: 1.4; }
 #funding-support .funder-name a { text-decoration: none; }
 @media (max-width: 650px) { #funding-support .funder { flex-basis: 100%; max-width: 100%; min-width: 0; } }
+
+/* Research topic illustrations; keep the diagram and application visually paired. */
+.research-visuals { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; max-width: 1120px; margin: 13px 0 24px; }
+.research-visual { min-width: 0; margin: 0; border: 1px solid #dce4ec; border-radius: 5px; overflow: hidden; background: #fff; }
+.research-visual .visual-media { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 8 / 5; background: #fff; }
+.research-visual .visual-media img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.research-visual .visual-caption { border-top: 1px solid #e3e8ee; padding: 11px 14px 13px; }
+.research-visual .visual-title { margin: 0 0 5px; color: #24466b; font-weight: bold; font-size: 1.02em; }
+.research-visual .visual-description { margin: 0; line-height: 1.4; font-size: 0.93em; color: #334155; }
+@media (max-width: 780px) { .research-visuals { grid-template-columns: minmax(0,1fr); gap: 12px; } }
 </style>
 </head>
 <body>
@@ -48,16 +58,80 @@
 
 <h2>Provable Adaptive Learning and Control</h2>
 <p>We develop analytical learning methods that identify useful dynamical information online and use that information for modeling, fault diagnosis, and feedback control. A recurring goal is to connect learning capability with mathematically verifiable excitation, stability, and convergence properties.</p>
+<div class="research-visuals">
+  <div class="research-visual">
+    <a class="visual-media" href="assets/research/adaptive-diagram.png" target="_blank" rel="noopener noreferrer"><img src="assets/research/adaptive-diagram.png" alt="Feedback control diagram: reference, adaptive controller, uncertain plant, measurements and online learner" loading="lazy" /></a>
+    <div class="visual-caption">
+      <p class="visual-title">Adaptive learning in a feedback loop</p>
+      <p class="visual-description">Input and output measurements feed an online learner. Learned dynamics inform the controller, with excitation, convergence and closed-loop stability as analysis objectives.</p>
+    </div>
+  </div>
+  <div class="research-visual">
+    <a class="visual-media" href="assets/research/adaptive-application.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/research/adaptive-application.jpg" alt="Concept illustration of an autonomous underwater vehicle following a desired path" loading="lazy" /></a>
+    <div class="visual-caption">
+      <p class="visual-title">AUV trajectory tracking</p>
+      <p class="visual-description">Illustrative application: use thruster commands and measured motion to learn uncertain hydrodynamics, then adapt feedback to improve tracking of a desired underwater path.</p>
+    </div>
+  </div>
+</div>
 
 <h2>Multi-Agent Distributed Learning and Control</h2>
 <p>We study cooperative learning, estimation, and control in networked dynamical systems, including coordination of heterogeneous agents and multi-robot systems under uncertainty and limited information exchange.</p>
+<div class="research-visuals">
+  <div class="research-visual">
+    <a class="visual-media" href="assets/research/multiagent-diagram.png" target="_blank" rel="noopener noreferrer"><img src="assets/research/multiagent-diagram.png" alt="Three networked agents with local learners, controllers and plants connected by neighbor communication" loading="lazy" /></a>
+    <div class="visual-caption">
+      <p class="visual-title">Distributed learning and coordination</p>
+      <p class="visual-description">Each agent uses local feedback and learning; neighboring agents exchange selected estimates or coordination information rather than requiring a centralized model.</p>
+    </div>
+  </div>
+  <div class="research-visual">
+    <a class="visual-media" href="assets/research/multiagent-application.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/research/multiagent-application.jpg" alt="Concept illustration of three AUVs coordinating underwater survey paths" loading="lazy" /></a>
+    <div class="visual-caption">
+      <p class="visual-title">Cooperative underwater surveying</p>
+      <p class="visual-description">Illustrative application: each AUV learns its own dynamics and shares local state or task information over limited neighbor links to coordinate survey trajectories.</p>
+    </div>
+  </div>
+</div>
 
 
 <h2>Hybrid, Switched, and Time-Delay Systems</h2>
 <p>Our work also addresses hybrid and switched control, impulsive systems, actuator constraints, and time-delay systems, including analysis and synthesis methods based on switching, dynamic IQCs, and related tools.</p>
+<div class="research-visuals">
+  <div class="research-visual">
+    <a class="visual-media" href="assets/research/hybrid-diagram.png" target="_blank" rel="noopener noreferrer"><img src="assets/research/hybrid-diagram.png" alt="Mode-dependent controller, input delay, switched plant and feedback signal" loading="lazy" /></a>
+    <div class="visual-caption">
+      <p class="visual-title">Mode-dependent control with delays</p>
+      <p class="visual-description">A scheduler selects the operating mode and corresponding controller; command delays and changing plant dynamics are explicitly represented in the feedback system.</p>
+    </div>
+  </div>
+  <div class="research-visual">
+    <a class="visual-media" href="assets/research/hybrid-application.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/research/hybrid-application.jpg" alt="Concept illustration of a fixed-wing test aircraft and airflow" loading="lazy" /></a>
+    <div class="visual-caption">
+      <p class="visual-title">Flight control across operating conditions</p>
+      <p class="visual-description">Illustrative application: schedule or switch flight controllers as airspeed or flight regime changes, while accounting for actuator response delays and maintaining closed-loop stability.</p>
+    </div>
+  </div>
+</div>
 
 <h2>Robotics and Autonomous Systems</h2>
 <p>Application areas include autonomous underwater vehicles, soft robots, multi-robot coordination, robotic manipulation, and intelligent sensing and diagnosis.</p>
+<div class="research-visuals">
+  <div class="research-visual">
+    <a class="visual-media" href="assets/research/robotics-diagram.png" target="_blank" rel="noopener noreferrer"><img src="assets/research/robotics-diagram.png" alt="Robot autonomy loop with perception, planning, feedback control, adaptive model, robot and environment" loading="lazy" /></a>
+    <div class="visual-caption">
+      <p class="visual-title">Learning-enabled robot autonomy</p>
+      <p class="visual-description">Perception informs planning, feedback control actuates the robot, and interaction measurements update the adaptive model used in decision-making.</p>
+    </div>
+  </div>
+  <div class="research-visual">
+    <a class="visual-media" href="assets/research/robotics-application.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/research/robotics-application.jpg" alt="Concept illustration of a pneumatic continuum robot manipulating a small object" loading="lazy" /></a>
+    <div class="visual-caption">
+      <p class="visual-title">Soft robotic manipulation</p>
+      <p class="visual-description">Illustrative application: learn the relation between pneumatic pressure, deformation and object interaction; use sensing and feedback to adapt the arm's shape and grasp.</p>
+    </div>
+  </div>
+</div>
 
 <h2>Recent and Selected Funded Projects</h2>
 <ul>
